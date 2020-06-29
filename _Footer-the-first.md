@@ -1,0 +1,1 @@
+So footer do something here but Idk what at the moment, but I'm about to figure it out!
